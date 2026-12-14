@@ -1,0 +1,83 @@
+[
+    {
+        "county_name": "Addison County",
+        "facility_name": "Addison County Home Health & Hospice",
+        "facility_physical_address": "254 Ethan Allen Highway",
+        "facility_physical_town": "New Haven",
+        "facility_physical_zip": "05472",
+        "phone_number": "802-388-7259",
+        "fax_number": "802-388-6126"
+    },
+    {
+        "county_name": "Caledonia",
+        "facility_name": "Caledonia Home Health Care",
+        "facility_physical_address": "161 Sherman Drive",
+        "facility_physical_town": "Saint Johnsbury",
+        "facility_physical_zip": "05819",
+        "phone_number": "802-748-8116",
+        "fax_number": "802-748-4628"
+    },
+    {
+        "county_name": "Chittenden",
+        "facility_name": "UVMHN Home Health and Hospice",
+        "facility_physical_address": "1110 Prim Road",
+        "facility_physical_town": "Colchester",
+        "facility_physical_zip": "05446",
+        "phone_number": "802-658-1900",
+        "fax_number": "802-860-6149"
+    },
+    {
+        "county_name": "Lamoille",
+        "facility_name": "Lamoille Home Health and Hospice",
+        "facility_physical_address": "54 Farr Avenue",
+        "facility_physical_town": "Morrisville",
+        "facility_physical_zip": "05661",
+        "phone_number": "802-888-4651",
+        "fax_number": "802-888-6423"
+    },
+    {
+        "county_name": "Orleans",
+        "facility_name": "Orleans Essex VNA Association and Hospice",
+        "facility_physical_address": "45 Lakemont Road",
+        "facility_physical_town": "Newport",
+        "facility_physical_zip": "05855",
+        "phone_number": "802-334-5213",
+        "fax_number": "802-334-8822"
+    },
+    {
+        "county_name": "Rutland",
+        "facility_name": "Bayada Home Health Care Inc",
+        "facility_physical_address": "2 South Main Street, Suites 2 & 4",
+        "facility_physical_town": "Rutland",
+        "facility_physical_zip": "05701",
+        "phone_number": "802-857-5030",
+        "fax_number": "802-857-5035"
+    },
+    {
+        "county_name": "Rutland",
+        "facility_name": "VNA and Hospice of the Southwest Region",
+        "facility_physical_address": "7 Albert Cree",
+        "facility_physical_town": "Rutland",
+        "facility_physical_zip": "05701",
+        "phone_number": "802-775-0568",
+        "fax_number": "802-775-2304"
+    },
+    {
+        "county_name": "Washington",
+        "facility_name": "Central Vermont Home Health and Hospice",
+        "facility_physical_address": "600 Granger Road",
+        "facility_physical_town": "Barre",
+        "facility_physical_zip": "05641",
+        "phone_number": "802-223-1878",
+        "fax_number": "802-223-6835"
+    },
+    {
+        "county_name": "Windsor",
+        "facility_name": "VNA and Hospice of Vermont and New Hampshire",
+        "facility_physical_address": "88 Prospect Street",
+        "facility_physical_town": "White River Junction",
+        "facility_physical_zip": "05001",
+        "phone_number": "802-478-7125",
+        "fax_number": "802-295-3163"
+    }
+]
